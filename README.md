@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date:02/12/2026
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -11,66 +11,29 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+1.Open Fusion 360 and start a new sketch on the front plane.
 
- ### STEP-1:  Start the sketch command
+2.Draw a rectangle of 100 × 60 mm for the main body of the camera and give the dimensions.
+<img width="1373" height="610" alt="Screenshot 2026-12-03 220107" src="https://github.com/user-attachments/assets/9f98d3d4-9ef5-4840-931b-2b3ab2fb8672" />
 
-   Select Sketch > Create Sketch.
+3.Finish the sketch and extrude the rectangle by 30 mm as a new body.
+<img width="1198" height="732" alt="Screenshot 2026-12-03 220136" src="https://github.com/user-attachments/assets/feed0184-4a8b-49a2-a2bf-b030c0aa81ed" />
 
- ### STEP-2:  Select the Sketch Plane
+4.Start a new sketch on the front face of the body and draw a circle of Ø50 for the lens.
+<img width="1227" height="660" alt="Screenshot 2026-12-03 220212" src="https://github.com/user-attachments/assets/ee93fb4e-674c-42d4-bf24-b6fda829eeef" />
 
-   Select the Front (XZ) Plane
+5.Finish the sketch and extrude the circle by 20 mm to make the lens.
+6.Draw the top parts on the top face, which are the Ø20 round button, the small square block and the 30 mm wide block. Extrude each one to the height given in the drawing.
+7.Cut the slanting face of the 30 mm block at 45° as shown in the  drawing.
+<img width="725" height="667" alt="Screenshot 2026-12-03 222718" src="https://github.com/user-attachments/assets/3ce94c7a-478f-4838-854b-8d81b71b5725" />
 
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
-
+8.Make a new drawing from the model, place the front, top, side views, then save the file.
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+<img width="656" height="547" alt="Screenshot 2026-12-03 222708" src="https://github.com/user-attachments/assets/be91cbfe-1d26-437d-a3cd-9ed0278013da" />
+
 
 ## OUTPUT
+<img width="1140" height="803" alt="Screenshot 2026-12-03 222819" src="https://github.com/user-attachments/assets/10a31752-6bd2-442f-acfa-10371a2d4259" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
